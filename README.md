@@ -1,11 +1,11 @@
-<a href="https://yoonseo-works-2026.well-myna-1618.chatgpt.site/">
+<a href="https://yoon778.github.io/">
   <img src="assets/portfolio-header.svg" width="100%" alt="최윤서의 포트폴리오 웹사이트 — 게임과 일상의 작은 상호작용을 만듭니다" />
 </a>
 
 <div align="center">
   <h1>최윤서 <sub>Yoonseo Choi</sub></h1>
   <p>게임의 선택, 하루의 기록, 대화의 흐름을 코드로 구현합니다.</p>
-  <h3><a href="https://yoonseo-works-2026.well-myna-1618.chatgpt.site/">포트폴리오 웹사이트 열기 ↗</a></h3>
+  <h3><a href="https://yoon778.github.io/">포트폴리오 웹사이트 열기 ↗</a></h3>
   <p>프로젝트의 과정과 결과, 학습과 회고를 한곳에서</p>
   <p><sub>현재 웹사이트는 열람 권한이 필요합니다. 아래 공개 저장소는 바로 둘러볼 수 있습니다.</sub></p>
   <p><a href="#게임">게임</a> · <a href="#웹">웹</a> · <a href="#앱">앱</a> · <a href="#학습">학습</a></p>
@@ -115,4 +115,4 @@
 
 ---
 
-<p align="center"><a href="https://yoonseo-works-2026.well-myna-1618.chatgpt.site/"><strong>포트폴리오 웹사이트 ↗</strong></a> · <a href="https://github.com/yoon778?tab=repositories">공개 저장소 전체</a> · <a href="assets/SOURCES.md">화면 출처</a></p>
+<p align="center"><a href="https://yoon778.github.io/"><strong>포트폴리오 웹사이트 ↗</strong></a> · <a href="https://github.com/yoon778?tab=repositories">공개 저장소 전체</a> · <a href="assets/SOURCES.md">화면 출처</a></p>
