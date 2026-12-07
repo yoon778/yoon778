@@ -31,7 +31,7 @@
 | 일진 키우기 · School Dominion <sub>비공개</sub> | Roblox 성장·권투 게임 | 60층 종례식까지 구현, 모바일 터치 전투 |
 | 학점 서바이버 <sub>비공개</sub> | 도트 생존 액션 (웹·Android·Unity) | 현재 게임 소스와 에셋 정리 |
 | [나가도 되나요?](https://github.com/yoon778/out-of-scale) | OpenGL 퍼즐 · 수업 팀 프로젝트 | 네 구역 독백·퍼즐 안내 통합, 최종 보고서와 발표 |
-| [Dead Route](https://github.com/yoon778/2D_project) | pico2d 잠입 배달 게임 · 수업 프로젝트 | 3차 발표와 90초 시연 영상, 실녹음 효과음 |
+| [Dead Route](https://github.com/yoon778/dead-route) | pico2d 잠입 배달 게임 · 수업 프로젝트 | 3차 발표와 90초 시연 영상, 실녹음 효과음 |
 
 <sub>비공개 저장소는 이름과 진행 내용만 공개합니다. 전체 진행 보드는 [포트폴리오 웹사이트](https://yoon778.github.io/#studio)에서 볼 수 있습니다.</sub>
 
@@ -123,7 +123,7 @@
 | --- | --- | --- |
 | [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) | Windows 프로그래밍 · 2인 팀 | 미니게임 5개와 엔딩 7개의 Win32 비주얼노벨 |
 | [나가도 되나요?](https://github.com/yoon778/out-of-scale) | 컴퓨터그래픽스 · 2인 팀 | 시점과 크기 착시로 방을 빠져나가는 OpenGL 1인칭 퍼즐 |
-| [Dead Route](https://github.com/yoon778/2D_project) | 2D 게임 프로그래밍 | 빛과 소음을 피해 좀비 골목에서 택배를 배달하는 2D 잠입 게임 |
+| [Dead Route](https://github.com/yoon778/dead-route) | 2D 게임 프로그래밍 | 빛과 소음을 피해 좀비 골목에서 택배를 배달하는 2D 잠입 게임 |
 
 ---
 
