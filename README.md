@@ -7,8 +7,8 @@
   <p>게임의 선택, 하루의 기록, 대화의 흐름을 코드로 구현합니다.</p>
   <h3><a href="https://yoon778.github.io/">포트폴리오 웹사이트 열기 ↗</a></h3>
   <p>프로젝트의 과정과 결과, 학습과 회고를 한곳에서</p>
-  <p><sub>현재 웹사이트는 열람 권한이 필요합니다. 아래 공개 저장소는 바로 둘러볼 수 있습니다.</sub></p>
-  <p><a href="#게임">게임</a> · <a href="#웹">웹</a> · <a href="#앱">앱</a> · <a href="#학습">학습</a></p>
+  <p><a href="#지금-만들고-있는-것">지금 만드는 것</a> · <a href="#게임">게임</a> · <a href="#웹">웹</a> · <a href="#앱">앱</a> · <a href="#수업에서-만든-게임">수업에서 만든 게임</a></p>
+  <p><sub>2026.12.07 갱신 · 매주 월요일 업데이트</sub></p>
 </div>
 
 ---
@@ -17,16 +17,29 @@
 
 | 프로젝트 | 분야 · 상태 | 핵심 구현 |
 | --- | --- | --- |
-| [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) | 게임 · 2인 팀 | Win32 게임 진행, 시나리오와 미니게임 |
-| [말사이](https://github.com/yoon778/mal-sai) | 웹 · AI 프로토타입 | 대화 상태, 평가 근거 검증, 기록 복원 |
+| [말사이](https://github.com/yoon778/mal-sai) | 앱 · 토스 출시 | 대화 상태, 평가 근거 검증, 회귀 테스트 |
 | [기특해](https://github.com/yoon778/giteukhae) | 앱 · 토스 출시 | 칭찬일기, 동물 성장, 기기 저장과 복원 |
-| [AutoMoney](https://github.com/yoon778/AutoMoney) | 앱 · Android MVP | 금융 알림 파싱, 중복 판별, 검토·집계 |
+| [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) | 게임 · 2인 팀 · 수업 프로젝트 | Win32 게임 진행, 시나리오와 미니게임 |
+| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | 게임 · 2인 팀 · 수업 프로젝트 | OpenGL 1인칭 크기 착시 퍼즐 |
+
+## 지금 만들고 있는 것
+
+| 프로젝트 | 분야 | 최근 진행 (12월 첫 주) |
+| --- | --- | --- |
+| Extra Shot, Please! <sub>비공개</sub> | Unity 카페 시뮬레이터 | 아이스 라떼·우유 디스펜서 추가, Steam 출시 로드맵 작성 |
+| 마법 영업 중 · Magic on Shift <sub>비공개</sub> | Unity 카페 랜덤 디펜스 | 로봇 직원·카드 드로우 웨이브, 캐릭터 8명 보행 아트 |
+| 일진 키우기 · School Dominion <sub>비공개</sub> | Roblox 성장·권투 게임 | 60층 종례식까지 구현, 모바일 터치 전투 |
+| 학점 서바이버 <sub>비공개</sub> | 도트 생존 액션 (웹·Android·Unity) | 현재 게임 소스와 에셋 정리 |
+| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | OpenGL 퍼즐 · 수업 팀 프로젝트 | 네 구역 독백·퍼즐 안내 통합, 최종 보고서와 발표 |
+| [Dead Route](https://github.com/yoon778/2D_project) | pico2d 잠입 배달 게임 · 수업 프로젝트 | 3차 발표와 90초 시연 영상, 실녹음 효과음 |
+
+<sub>비공개 저장소는 이름과 진행 내용만 공개합니다. 전체 진행 보드는 [포트폴리오 웹사이트](https://yoon778.github.io/#studio)에서 볼 수 있습니다.</sub>
 
 ## 게임
 
 ### [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project)
 
-**플레이 결과와 인물 선택이 7개 엔딩으로 이어지는 Win32 비주얼노벨**
+**플레이 결과와 인물 선택이 7개 엔딩으로 이어지는 Win32 비주얼노벨** · <sub>Windows 프로그래밍 수업 팀 프로젝트</sub>
 
 `C++20` `Win32 API` `GDI / GDI+`
 
@@ -94,7 +107,7 @@
 
 ### [AutoMoney](https://github.com/yoon778/AutoMoney)
 
-**금융 알림을 거래 기록으로 정리하는 Android 가계부 MVP**
+**금융 알림을 거래 기록으로 정리하는 Android 가계부 MVP** · <sub>MVP까지 만들고 개발 중단</sub>
 
 `Kotlin` `Jetpack Compose` `Room` `Coroutines / Flow`
 
@@ -102,17 +115,16 @@
 
 [알림 처리 흐름과 Android 실행](https://github.com/yoon778/AutoMoney)
 
-## 학습
+## 수업에서 만든 게임
 
-| 과목 | 학습 범위 · 공개 기록 |
-| --- | --- |
-| Windows 프로그래밍 | C++ · 메시지 처리 · 입력 · GDI, [팀 게임으로 연결한 결과](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) |
-| 자료구조 | 배열 · 연결 리스트 · 트리 · 되돌리기와 상태 저장 |
-| 컴퓨터그래픽스 | 행렬 · 좌표 · 기초 계산과 자료 처리 |
-| 2D 게임 프로그래밍 | Python · pico2d, [DRILL 09](https://github.com/yoon778/DRILL_09) · [수업 실습](https://github.com/yoon778/2DGP-2023184034) |
+수업 실습 저장소는 빼고, 수업에서 직접 기획하고 완성한 게임만 남겼습니다.
 
-2D 게임 프로그래밍 저장소는 [원본 수업 저장소](https://github.com/unreal-class/2026-2DGP)를 포크한 학습 기록입니다.
+| 게임 | 수업 | 내용 |
+| --- | --- | --- |
+| [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) | Windows 프로그래밍 · 2인 팀 | 미니게임 5개와 엔딩 7개의 Win32 비주얼노벨 |
+| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | 컴퓨터그래픽스 · 2인 팀 | 시점과 크기 착시로 방을 빠져나가는 OpenGL 1인칭 퍼즐 |
+| [Dead Route](https://github.com/yoon778/2D_project) | 2D 게임 프로그래밍 | 빛과 소음을 피해 좀비 골목에서 택배를 배달하는 2D 잠입 게임 |
 
 ---
 
-<p align="center"><a href="https://yoon778.github.io/"><strong>포트폴리오 웹사이트 ↗</strong></a> · <a href="https://github.com/yoon778?tab=repositories">공개 저장소 전체</a> · <a href="assets/SOURCES.md">화면 출처</a></p>
+<p align="center"><a href="https://yoon778.github.io/"><strong>포트폴리오 웹사이트 ↗</strong></a> · <a href="https://yoon778.github.io/#studio">진행 보드</a> · <a href="https://github.com/yoon778?tab=repositories">공개 저장소 전체</a> · <a href="assets/SOURCES.md">화면 출처</a></p>
