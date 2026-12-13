@@ -8,7 +8,7 @@
   <h3><a href="https://yoon778.github.io/">포트폴리오 웹사이트 열기 ↗</a></h3>
   <p>프로젝트의 과정과 결과, 학습과 회고를 한곳에서</p>
   <p><a href="#지금-만들고-있는-것">지금 만드는 것</a> · <a href="#게임">게임</a> · <a href="#웹">웹</a> · <a href="#앱">앱</a> · <a href="#수업에서-만든-게임">수업에서 만든 게임</a></p>
-  <p><sub>2026.12.07 갱신 · 매주 월요일 업데이트</sub></p>
+  <p><sub>2026.12.14 갱신 · 매주 월요일 업데이트</sub></p>
 </div>
 
 ---
@@ -24,14 +24,13 @@
 
 ## 지금 만들고 있는 것
 
-| 프로젝트 | 분야 | 최근 진행 (12월 첫 주) |
+| 프로젝트 | 분야 | 최근 진행 (12월 둘째 주) |
 | --- | --- | --- |
-| Extra Shot, Please! <sub>비공개</sub> | Unity 카페 시뮬레이터 | 아이스 라떼·우유 디스펜서 추가, Steam 출시 로드맵 작성 |
-| 마법 영업 중 · Magic on Shift <sub>비공개</sub> | Unity 카페 랜덤 디펜스 | 로봇 직원·카드 드로우 웨이브, 캐릭터 8명 보행 아트 |
-| 일진 키우기 · School Dominion <sub>비공개</sub> | Roblox 성장·권투 게임 | 60층 종례식까지 구현, 모바일 터치 전투 |
+| Extra Shot, Please! <sub>비공개</sub> | Unity 카페 시뮬레이터 | 한국어·영어 지원, 설정 화면, 손님 유형·평판·일일 목표 |
+| 마법 영업 중 · Magic on Shift <sub>비공개</sub> | Unity 카페 랜덤 디펜스 | STOVE 스토어 페이지와 등급 심사 자료, 직원·손님 아트 재작업 |
+| 일진 키우기 · School Dominion <sub>비공개</sub> | Roblox 성장·권투 게임 | 재입학, 일일 퀘스트, 전 서버 순위판, 칭호 |
+| 화마 진압대 <sub>비공개 · 새 프로젝트</sub> | Unity 2D 픽셀 소방 액션 | 호스·도끼 전투, 불의 괴물 5종, 보스방 |
 | 학점 서바이버 <sub>비공개</sub> | 도트 생존 액션 (웹·Android·Unity) | 현재 게임 소스와 에셋 정리 |
-| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | OpenGL 퍼즐 · 수업 팀 프로젝트 | 네 구역 독백·퍼즐 안내 통합, 최종 보고서와 발표 |
-| [Dead Route](https://github.com/yoon778/dead-route) | pico2d 잠입 배달 게임 · 수업 프로젝트 | 3차 발표와 90초 시연 영상, 실녹음 효과음 |
 
 <sub>비공개 저장소는 이름과 진행 내용만 공개합니다. 전체 진행 보드는 [포트폴리오 웹사이트](https://yoon778.github.io/#studio)에서 볼 수 있습니다.</sub>
 
@@ -122,8 +121,8 @@
 | 게임 | 수업 | 내용 |
 | --- | --- | --- |
 | [고백은 세이브 로드가 없다](https://github.com/yoon778/26_WinAPI_No_Save_Love_Project) | Windows 프로그래밍 · 2인 팀 | 미니게임 5개와 엔딩 7개의 Win32 비주얼노벨 |
-| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | 컴퓨터그래픽스 · 2인 팀 | 시점과 크기 착시로 방을 빠져나가는 OpenGL 1인칭 퍼즐 |
-| [Dead Route](https://github.com/yoon778/dead-route) | 2D 게임 프로그래밍 | 빛과 소음을 피해 좀비 골목에서 택배를 배달하는 2D 잠입 게임 |
+| [나가도 되나요?](https://github.com/yoon778/out-of-scale) | 컴퓨터그래픽스 · 2인 팀 · 완료 | 시점과 크기 착시로 방을 빠져나가는 OpenGL 1인칭 퍼즐 |
+| [Dead Route](https://github.com/yoon778/dead-route) | 2D 게임 프로그래밍 · 완료 | 빛과 소음을 피해 좀비 골목에서 택배를 배달하는 2D 잠입 게임 |
 
 ---
 
